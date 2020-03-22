@@ -1,16 +1,18 @@
-Welcome.
+Welcome. (Work in progress)
 
 Everything what I've done here was setup on Arch Linux, more about my computer speficication you can read here:
 
- * [My configuration](https://wiki.archlinux.org/index.php?title=PCI_passthrough_via_OVMF/Examples#Muata's_setup)
+ * "My configuration":https://wiki.archlinux.org/index.php?title=PCI_passthrough_via_OVMF/Examples#Muata's_setup
 
 If you want to do it by yourself you better read that:
 
- * [Instruction from Arch Wiki](https://wiki.archlinux.org/index.php/PCI_passthrough_via_OVMF)
+ * "Instruction from Arch Wiki":https://wiki.archlinux.org/index.php/PCI_passthrough_via_OVMF
 
-# IOMMU Groups
+***
 
-`IOMMU Group 0:
+*IOMMU Groups:*
+<pre><code>
+IOMMU Group 0:
         00:00.0 Host bridge [0600]: Intel Corporation 4th Gen Core Processor DRAM Controller [8086:0c00] (rev 06)
 IOMMU Group 1:
         00:01.0 PCI bridge [0604]: Intel Corporation Xeon E3-1200 v3/4th Gen Core Processor PCI Express x16 Controller [8086:0c01] (rev 06)
@@ -40,4 +42,8 @@ IOMMU Group 8:
         00:1c.0 PCI bridge [0604]: Intel Corporation 8 Series/C220 Series Chipset Family PCI Express Root Port #1 [8086:8c10] (rev d5)
 IOMMU Group 9:
         00:1c.4 PCI bridge [0604]: Intel Corporation 8 Series/C220 Series Chipset Family PCI Express Root Port #5 [8086:8c18] (rev d5)
-`
+</code></pre>
+
+***
+*Configuration*
+
