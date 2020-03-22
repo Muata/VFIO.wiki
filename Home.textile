@@ -54,8 +54,3 @@ GRUB_DISTRIBUTOR="Arch"
 GRUB_CMDLINE_LINUX_DEFAULT="loglevel=3 quiet raid0.default_layout=2 intel_iommu=on iommu=pt vfio-pci.ids=10de:1c03,10de:10f1" 
 GRUB_CMDLINE_LINUX="nvidia-drm.modeset=1 elevator=noop"
 </code></pre>
-
-The most important things for passthough:
-intel_iommu=on
-iommu=pt
-vfio-pci.ids=10de:1c03,10de:10f1
