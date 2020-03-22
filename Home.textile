@@ -54,3 +54,9 @@ GRUB_DISTRIBUTOR="Arch"
 GRUB_CMDLINE_LINUX_DEFAULT="loglevel=3 quiet raid0.default_layout=2 intel_iommu=on iommu=pt vfio-pci.ids=10de:1c03,10de:10f1" 
 GRUB_CMDLINE_LINUX="nvidia-drm.modeset=1 elevator=noop"
 </code></pre>
+
+*mkinitcpio:*
+<pre><code>
+MODULES=(vfio_pci vfio vfio_iommu_type1 vfio_virqfd)
+HOOKS=(base udev mdadm_udev lvm2 autodetect modconf block filesystems keyboard fsck)
+</code></pre>
