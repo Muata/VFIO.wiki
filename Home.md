@@ -1,4 +1,4 @@
-Welcome to the my VFIO setup.
+Welcome.
 
 Everything what I've done here was setup on Arch Linux, more about my computer speficication you can read here:
 
