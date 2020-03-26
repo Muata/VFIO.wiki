@@ -60,3 +60,26 @@ GRUB_CMDLINE_LINUX="nvidia-drm.modeset=1 elevator=noop"
 MODULES=(vfio_pci vfio vfio_iommu_type1 vfio_virqfd)
 HOOKS=(base udev mdadm_udev lvm2 autodetect modconf block filesystems keyboard fsck)
 </code></pre>
+
+*Dynamically isolated cpus:*
+<pre><code>
+mkdir /etc/libvirt/hooks
+chmod 755 /etc/libvirt/hooks
+cd /etc/libvirt/hooks
+copy script from https://github.com/Muata/VFIO/blob/master/qemu (Should work's for 4 core 8 threads intel cpu's)
+chmod +x qemu
+ </code</pre>
+Launch VM and check its working:
+<pre><code>
+sudo journalctl -b | grep cset
+mar 26 13:05:55 unknown unknown: libvirt-qemu cset: Reserving CPUs 1-3,5-7 for VM win10
+mar 26 13:05:55 unknown cset: --> modified cpuset "machine.slice"
+mar 26 13:05:56 unknown cset: --> activating shielding:
+mar 26 13:05:56 unknown cset: moving 950 tasks from root into system cpuset...
+mar 26 13:05:56 unknown cset: kthread shield activated, moving 73 tasks into system cpuset...
+mar 26 13:05:56 unknown cset: **> 48 tasks are not movable, impossible to move
+mar 26 13:05:56 unknown cset: proc_list_no_tasks-system
+mar 26 13:05:56 unknown cset: proc_list_no_tasks-user
+mar 26 13:05:56 unknown unknown: libvirt-qemu cset: Successfully reserved CPUs 1-3,5-7
+
+</code</pre>
