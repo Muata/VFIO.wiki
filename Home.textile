@@ -68,7 +68,7 @@ chmod 755 /etc/libvirt/hooks
 cd /etc/libvirt/hooks
 copy script from https://github.com/Muata/VFIO/blob/master/qemu (Should work's for 4 core 8 threads intel cpu's)
 chmod +x qemu
- </code</pre>
+ </code></pre>
 Launch VM and check its working:
 <pre><code>
 sudo journalctl -b | grep cset
