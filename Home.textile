@@ -69,7 +69,9 @@ cd /etc/libvirt/hooks
 copy script from https://github.com/Muata/VFIO/blob/master/qemu (Should work's for 4 core 8 threads intel cpu's)
 chmod +x qemu
  </code></pre>
-Launch VM and check its working:
+
+Launch VM and check if it's working:
+
 <pre><code>
 sudo journalctl -b | grep cset
 mar 26 13:05:55 unknown unknown: libvirt-qemu cset: Reserving CPUs 1-3,5-7 for VM win10
